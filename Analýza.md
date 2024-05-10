@@ -1,1 +1,5 @@
-![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/2564d85f-d019-4d24-b387-90ea3d43309d)
+Dialog slouzi k analýze dopisu pomoci nastroju umele inteligence (chatGPT, Lindat translator, Lindat NameTag)
+
+
+![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/472e1974-bba5-4a45-9cfe-d6c9d34501cc)
+
