@@ -7,4 +7,6 @@ Lze nahrat novy soubor. Pri nahrani souboru na server, spousti se generovani obr
 
  Nasledne obrazky jsou postune poslane na PERO server pro generovani OCR a alto.xml soubor. Tento ukol je casove narocny, a probiha na pozadi.
 
-Na teto strance je videt stav kazdeho souboru: pocet stran (jpeg obrazku), pocet zpravanych stranek (t.j. generovanych PERO alto.xml souboru) a pocet dopsu uzivatelem ulozene
+Na teto strance je videt stav kazdeho souboru: pocet stran (jpeg obrazku), pocet zpravanych stranek (t.j. generovanych PERO alto.xml souboru) a pocet dopsu uzivatelem ulozene.
+
+Lze zavolat znovu generovani alto souboru.
