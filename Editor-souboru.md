@@ -1,11 +1,18 @@
 
-![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/2ca79ca0-6b12-411b-9d59-ba0f355ac66a)
+## Hlavni stranka pro editovani dopisu PDF souboru.
+
+![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/e17191a1-1599-4748-afbf-f8694b562cdd)
 
 
-Hlavni stranka pro editovani dopisu PDF souboru.
+Editace pole dopisu:
+
+![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/3a03935d-1bf7-46b2-917a-6e86dee8b9af)
 
 
-Akce na dopisu:
+Pomoci kontextoveho menu nad obrazkem:
+
+![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/8345333c-ad61-4a91-a18f-a7cffcba7daf)
+
 
 ![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/d024141d-ec60-4ad6-9f68-1989cf41bf80)
 
