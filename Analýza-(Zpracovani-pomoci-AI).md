@@ -4,3 +4,4 @@ Dialog slouzi k analýze dopisu pomoci nastroju umele inteligence (chatGPT, Lind
 
 
 
+Pin: pri analyze muze se stat, ze nova hodnota pole vracena AI je horsi nez predchozi, jiz ulozenou. Pri aktivace "pinu" (Zachovat předchozí hodnotu) hodnota danneho pole zustava nezměněna pred ulozenim. 
