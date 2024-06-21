@@ -10,6 +10,6 @@ Tato stranka slouzi k nahrani novych souboru PDF na server.
 Pole:
 
   - Název knihy: Zobrazi se na seznamu. Pouziva se pri vychozi zakladani chatGPT dotaz.
-  - Tenant: Projekt z databaze. Pri zpracovani autoru, repositare, klicovych slov a jine, filtruje nabizene vysledku v polich podle tohoto nastaveni.
+  - Tenant: tenant z HIKO db. Pri zpracovani autoru, repositare, klicovych slov a jine, filtruje nabizene vysledku v polich podle tohoto nastaveni pro sparovani s DB
   - Výchozí autor, Výchozí příjemce: Pri zakladani noveho dopisu se automaticky vyplnujou pole pomoci techto konfiguracnich parametru.
   - Počet sloupců: Počet sloupců ve zpracovanem PDF souboru. Je dulezity pro spravne vytvoreni textu dle vyberu v obrazku.
