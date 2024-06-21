@@ -1,9 +1,13 @@
 ## [Instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
-## Stránky:
+## Aplikace:
 
 * [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki)
 
 * [Přidaní nových souborů](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/P%C5%99idan%C3%AD-nov%C3%BDch-soubor%C5%AF)
 
 * [Editor souborů](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Editor-souboru)
+
+* [Nastavení souboru](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Nastaven%C3%AD-souboru)
+
+* [Analýza (Zpracování pomocí AI)](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Anal%C3%BDza-(Zpracovani-pomoci-AI))
