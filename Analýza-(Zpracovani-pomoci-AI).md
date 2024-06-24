@@ -17,7 +17,7 @@ Dotaz se sklada ze ctyr casti:
 2. Dotaz nastaven v konfiguraci aplikaci pro definice nekterych pojmu
   > "Oslovení je na začátku dopisu. Incipit a explicit musi byt v originalnim jazyku. Definice incipitu – první věta či větný celek textu dokumentu, bez úvodního pozdravu a oslovení, cca. 10 slov. Definice explicitu – poslední věta či větný celek textu dokumentu, pred rozloučením, bez závěrečného pozdravu a podpisu, cca. 10 slov"
 3. Dotaz nastaven v konfiguraci aplikaci pro definice pole vracenych v odpovedi.
-`
+```
         Datum musi byt v ISO format. Salutation is at the letter begining. The JSON format definition is
         {
             salutation: string,
@@ -37,6 +37,6 @@ Dotaz se sklada ze ctyr casti:
             signature: string, 
             summary: text
         }
-`
+```
 
 4. Obsah dopisu jako text nebo obrazky 
