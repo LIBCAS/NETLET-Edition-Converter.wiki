@@ -12,4 +12,5 @@ Podobne jako v dialogu "Přidat nový soubor" plus:
 Vice:
   - Zakladni pojmy: [https://www.umeligence.cz/chatgpt-do-hloubky](https://www.umeligence.cz/chatgpt-do-hloubky)
   - O dotazovani: [https://www.unite.ai/cs/prompt-engineering-in-chatgpt/](https://www.unite.ai/cs/prompt-engineering-in-chatgpt/)
+  - Plna dokumentace od openAI: [https://platform.openai.com/docs/overview](https://platform.openai.com/docs/overview)
 
