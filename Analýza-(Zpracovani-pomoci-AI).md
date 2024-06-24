@@ -11,3 +11,10 @@ Informace o cene openAI: [https://openai.com/api/pricing/](https://openai.com/ap
 
 
 Pin: pri analyze muze se stat, ze nova hodnota pole vracena AI je horsi nez predchozi, jiz ulozenou. Pri aktivace "pinu" (Zachovat předchozí hodnotu) hodnota danneho pole zustava nezměněna pred ulozenim. 
+
+Dotaz se sklada ze ctyr casti:
+1. Uzivatelsky dotaz nastaven v dialogu
+2. Dotaz nastaven v konfiguraci aplikaci pro definice nekterych pojmu
+  > "Oslovení je na začátku dopisu. Incipit a explicit musi byt v originalnim jazyku. Definice incipitu – první věta či větný celek textu dokumentu, bez úvodního pozdravu a oslovení, cca. 10 slov. Definice explicitu – poslední věta či větný celek textu dokumentu, pred rozloučením, bez závěrečného pozdravu a podpisu, cca. 10 slov"
+3. Dotaz nastaven v konfiguraci aplikaci pro definice pole vracenych v odpovedi
+4. Text nebo obrazky posilane
