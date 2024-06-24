@@ -4,8 +4,8 @@ Dialog slouzi k analýze dopisu pomoci nastroju umele inteligence (chatGPT, Lind
 
 
   * chatGPT model: Lze vybrat vychozi model pro analyzu dopisu pomoci chatGPT:
-    - gpt-3.5-turbo: levnejsi model. Je rychlejsi. Zpracovava jen ztextu
-    - gpt-4o: drazsi model (kolem 10x). Lze posilat dopys jako obrazek nebo text. Je pomalejsi.
+    - gpt-3.5-turbo: levnejsi model. Je rychlejsi. Zpracovava jen z textu
+    - gpt-4o: drazsi model (kolem 10x). Lze posilat dopys jako obrazek nebo text. Je pomalejsi. 
 
 Informace o cene openAI: [https://openai.com/api/pricing/](https://openai.com/api/pricing/)
 
