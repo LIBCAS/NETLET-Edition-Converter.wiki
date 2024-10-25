@@ -1,3 +1,5 @@
+## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/O-Projektu)
+
 ## [Instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
 ## Aplikace:
