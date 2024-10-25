@@ -13,3 +13,9 @@ Umožní vytváření strukturovaných metadat z tištěných edic korespondence
   - Pro ulozeni, indexaci a nasledne hledani: SOLR [https://solr.apache.org/](https://solr.apache.org/)
 
   Aplikace bezi v JAVA kontaineru tomcat. Webove rozhrani je implementovan pomoci framework Angular
+
+##Stručný popis
+
+  NETLET-Edition-Converter umoznuje nahravat zdigitalizovanou korespondence v podobe PDF.
+  Nasledne aplikace generuje obrazky z kazde strane. Pomoci nastroje PERO generuje ALTO xml soubory kazde strany. Tyto udaje jsou indexovane do SOLRu.
+  Uzivatel muze nasledne zpracovat soubory. Lze v obrazku vybrat oblasti, ktere definujou dopis. Tyto oblasty lze primo posilat do konkretnich pole metadat, nebo poslat textove nebo jako obrazek do nastroje openAI. Pomoci modelu gpt-3.5-turbo (pro texty) nebo   
