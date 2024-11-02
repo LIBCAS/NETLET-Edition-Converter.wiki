@@ -1,4 +1,4 @@
-Dialog slouži k analýze dopisu pomocí nástrojů umělé inteligence (chatGPT, Lindat translator, Lindat NameTag)
+Dialog slouží k analýze dopisu pomocí nástrojů umělé inteligence (chatGPT, Lindat translator, Lindat NameTag)
 
 ![image](https://github.com/user-attachments/assets/e4f1befa-fe94-46bb-ba8a-877f7cdb04d0)
 
