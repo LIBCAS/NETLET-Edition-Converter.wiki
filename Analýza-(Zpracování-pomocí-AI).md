@@ -39,4 +39,5 @@ Definice JSON formátu:
             signature: string, 
             summary: text
         }
+
 4. Obsah dopisu jako text nebo obrázky 
