@@ -16,9 +16,11 @@ Dotaz se skládá ze čtyř částí:
 1. Uživatelský dotaz nastavený v dialogu
 2. Dotaz nastavený v konfiguraci aplikace pro definici některých pojmů
   > "Oslovení je na začátku dopisu. Incipit a explicit musí být v originálním jazyce. Definice incipitu – první věta či větný celek textu dokumentu, bez úvodního pozdravu a oslovení, cca. 10 slov. Definice explicitu – poslední věta či větný celek textu dokumentu, před rozloučením, bez závěrečného pozdravu a podpisu, cca. 10 slov"
-3. Dotaz nastaven v konfiguraci aplikace pro definici polí vrácených v odpovědi.
+3. Dotaz nastavený v konfiguraci aplikace pro definici polí vrácených v odpovědi.
+
 Datum musí byt v ISO formátu.
-Salutation is at the letter begining.
+
+Salutation je na začátku dopisu.
 
 Definice JSON formátu:
         {
