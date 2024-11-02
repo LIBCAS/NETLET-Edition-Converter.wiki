@@ -1,11 +1,11 @@
-Dialog slouzi k analýze dopisu pomoci nastroju umele inteligence (chatGPT, Lindat translator, Lindat NameTag)
+Dialog slouži k analýze dopisu pomocí nástrojů umělé inteligence (chatGPT, Lindat translator, Lindat NameTag)
 
 ![image](https://github.com/user-attachments/assets/e4f1befa-fe94-46bb-ba8a-877f7cdb04d0)
 
 
-  * chatGPT model: Lze vybrat vychozi model pro analyzu dopisu pomoci chatGPT:
-    - gpt-3.5-turbo: levnejsi model. Je rychlejsi. Zpracovava jen z textu
-    - gpt-4o: drazsi model (kolem 10x). Lze posilat dopys jako obrazek nebo text. Je pomalejsi. 
+  * Lze vybrat vychozí model pro analýzu dopisu pomocí chatGPT:
+    - gpt-3.5-turbo: levnější a rychlejší model, ale zpracovává jen z textu
+    - gpt-4o: dražší a pomalejší model, ale lze posílat text i obrázek 
 
 Informace o ceně openAI: [https://openai.com/api/pricing/](https://openai.com/api/pricing/)
 
