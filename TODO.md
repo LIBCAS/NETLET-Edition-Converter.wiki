@@ -1,6 +1,7 @@
 TO-DO list:
-* Login / Sprava uzivatelu
-* Vetsi integrace mezi db hodnoty a volne hodnoty. Rozsireni seznamu poli
-* Export do DB
-* Moznost zpracovat jine zdrojove formaty, nejen PDF. Napriklad zip s jpeg/png souboru 
-* Entities, klicova slova, mista, osobnosti...
+* Přihlašování a správa uživatelů
+* Větší integrace mezi databázovými hodnotami a volnými hodnotami.
+* Rozšíření seznamu polí
+* Přímý export do databáze HIKO
+* Možnost zpracovávat jiné zdrojové formáty, nejen PDF. Např. zip složený z jpeg/png souborů. 
+* Entities, klíčová slova, místa, osobnosti...
