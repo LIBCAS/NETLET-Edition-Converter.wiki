@@ -1,10 +1,10 @@
-## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/O-Projektu)
+## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki)
 
 ## [Instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
 ## Aplikace:
 
-* [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki)
+* [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Home)
 
 * [Přidaní nových souborů](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/P%C5%99idan%C3%AD-nov%C3%BDch-soubor%C5%AF)
 
