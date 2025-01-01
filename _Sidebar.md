@@ -4,7 +4,7 @@
 
 ## [Aplikace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
-* [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki)
+* [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter#home-page)
 
 * [Přidaní nových souborů](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/P%C5%99idan%C3%AD-nov%C3%BDch-soubor%C5%AF)
 
