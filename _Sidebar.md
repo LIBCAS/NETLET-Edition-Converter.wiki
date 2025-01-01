@@ -2,7 +2,7 @@
 
 ## [Instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
-## [Aplikace] (https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
+## [Aplikace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
 * [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki)
 
