@@ -1,8 +1,10 @@
 ## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/O-Projektu)
 
-## [Instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
+## [Popis instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
-## [Aplikace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
+## [Testovací instance](http://80.211.210.247/)
+
+## [Popis aplikace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
 * [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter#home-page)
 
