@@ -18,4 +18,4 @@
 
 * [Analýza (Zpracování pomocí AI)](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Anal%C3%BDza-(Zpracovani-pomoci-AI))
 
-## [Další rozvoj](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/TODO)
+## [Plánovaný rozvoj](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Pl%C3%A1novan%C3%BD-rozvoj)
