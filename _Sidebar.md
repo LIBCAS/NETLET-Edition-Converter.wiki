@@ -6,7 +6,7 @@
 
 ## [Testovací instance](http://80.211.210.247/)
 
-## [Popis aplikace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
+## [Popis aplikace - manuál](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
 * [Home](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter#home-page)
 
