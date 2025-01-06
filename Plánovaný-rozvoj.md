@@ -1,4 +1,4 @@
-TO-DO list (rozvoj v roce 2025):
+Plánovaný rozvoj v roce 2025:
 * Přihlašování a správa uživatelů
 * Větší integrace mezi databázovými hodnotami a volnými hodnotami.
 * Rozšíření seznamu polí
