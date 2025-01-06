@@ -1,5 +1,7 @@
 ## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/O-Projektu)
 
+## [Licenční podmínky]
+
 ## [Popis instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
 ## [Testovací instance](http://80.211.210.247/)
