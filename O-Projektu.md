@@ -24,7 +24,7 @@ Aplikace zcela nově přistupuje k využití tištěných edic historické kores
 
 Aplikace běží v JAVA kontejneru Tomcat. Webové rozhraní je implementováno pomocí frameworku Angular.
 
-  * Pro backend aplikace je implementovana v JAVA. Minimalne pozadovana verze JDK11
-  * Jako uloziste dat aplikace pouziva [Apache SOLR](https://solr.apache.org/). SOLR umoznuje rychle indexaci a vyhledavani
-  * Klient je implementováno pomocí frameworku [Angular](https://angular.dev/). 
+  * Backend aplikace je implementován v JAVA. Minimální požadovaná verze je JDK11.
+  * Jako úložiště dat aplikace používá [Apache SOLR](https://solr.apache.org/). SOLR umožňuje rychlou indexaci obsahu a vyhledávání.
+  * Klient je implementován pomocí frameworku [Angular](https://angular.dev/). 
 
