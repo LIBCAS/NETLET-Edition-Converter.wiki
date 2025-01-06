@@ -4,7 +4,7 @@
 
 ## [Popis instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
-## [Testovací instance](http://80.211.210.247/)
+## [Testovací instance](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Test-instance)
 
 ## [Popis aplikace - manuál](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
