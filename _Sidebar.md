@@ -4,7 +4,7 @@
 
 ## [Popis instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
-## [Testovací instance](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Test-instance)
+## [Testovací instance](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Testovaci-instance)
 
 ## [Popis aplikace - manuál](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/NETLET-Edition-Converter)
 
