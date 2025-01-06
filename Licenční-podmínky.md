@@ -1,0 +1,1 @@
+Software NETLET Edition Converter je vyvíjen pod open source licencí [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html). Je volně dostupný všem zájemcům o využití. Zvolená licence umožňuje i jeho další vývoj třetími stranami s tím, že zdrojový kód musí být i nadále volně dostupný a využitelný pro celou uživatelskou i vývojářskou komunitu. 
