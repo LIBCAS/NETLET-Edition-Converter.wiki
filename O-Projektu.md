@@ -12,9 +12,15 @@ Umožňuje vytváření strukturovaných metadat z tištěných edic koresponden
 * Získání klíčových slov: NameTag 3 ([ufal.mff.cuni.cz](https://ufal.mff.cuni.cz/nametag/3))
 * Uložení, indexace a následné hledání: SOLR ([solr.apache.org](https://solr.apache.org/))
 
+**Používané technologie pro vyvoj aplikace:**
 Aplikace běží v JAVA kontejneru Tomcat. Webové rozhraní je implementováno pomocí frameworku Angular.
 
-##Stručný popis
+  * Pro backend aplikace je implementovana v JAVA. Minimalne pozadovana verze JDK11
+  * Jako uloziste dat aplikace pouziva [Apache SOLR](https://solr.apache.org/). SOLR umoznuje rychle indexaci a vyhledavani
+  * Klient je implementováno pomocí frameworku [Angular](https://angular.dev/). 
+
+
+**Stručný popis**
 
 NETLET-Edition-Converter umožňuje nahrávat digitalizovanou korespondenci ve formátu PDF. Aplikace generuje obrázky z každé stránky, používá nástroj PERO pro generování ALTO XML souborů pro každou stránku a tyto údaje indexuje do SOLRu. Uživatel může zpracovávat soubory, vybírat oblasti v obrázcích definující dopisy a posílat je do konkrétních polí metadat, nebo jako textové/obrázkové vstupy do openAI. Modely (např. GPT-3.5-turbo a GPT-4o) pak předvyplňují pole jako odesílatel, příjemce, datum, místo, incipit, explicit a generují abstrakt dopisu v češtině i angličtině.
 
