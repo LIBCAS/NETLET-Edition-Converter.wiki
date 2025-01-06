@@ -1,6 +1,6 @@
 ## [O projektu](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/O-Projektu)
 
-## [Licenční podmínky]()
+## [Licenční podmínky](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Licen%C4%8Dn%C3%AD-podm%C3%ADnky)
 
 ## [Popis instalace](https://github.com/LIBCAS/NETLET-Edition-Converter/wiki/Instalace)
 
