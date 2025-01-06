@@ -13,6 +13,7 @@ Umožňuje vytváření strukturovaných metadat z tištěných edic koresponden
 * Uložení, indexace a následné hledání: SOLR ([solr.apache.org](https://solr.apache.org/))
 
 **Používané technologie pro vyvoj aplikace:**
+
 Aplikace běží v JAVA kontejneru Tomcat. Webové rozhraní je implementováno pomocí frameworku Angular.
 
   * Pro backend aplikace je implementovana v JAVA. Minimalne pozadovana verze JDK11
