@@ -26,5 +26,7 @@ Aplikace běží v JAVA kontejneru Tomcat. Webové rozhraní je implementováno 
 
   * Backend aplikace je implementován v JAVA. Minimální požadovaná verze je JDK11.
   * Jako úložiště dat aplikace používá [Apache SOLR](https://solr.apache.org/). SOLR umožňuje rychlou indexaci obsahu a vyhledávání.
-  * Klient je implementován pomocí frameworku [Angular](https://angular.dev/). 
+  * Klient je implementován pomocí frameworku [Angular](https://angular.dev/).
+
+Software NETLET Edition Converter je jedním z hlavních výstupů projektu NETLET (https://netlet.lib.cas.cz/), který byl podpořen z programu NAKI III Ministerstva kultury ČR pod identifikačním kódem: DH23P03OVV052.
 
