@@ -6,7 +6,7 @@ Cílem je umožnit vytváření strukturovaných metadat z tištěných edic kor
 
 **Stručný popis**
 
-NETLET-Edition-Converter umožňuje nahrávat digitalizovanou korespondenci ve formátu PDF. Aplikace generuje obrázky z každé stránky, používá nástroj PERO pro generování ALTO XML souborů pro každou stránku a tyto údaje indexuje do SOLRu. Uživatel může zpracovávat soubory, vybírat oblasti v obrázcích definující dopisy a posílat je do konkrétních polí metadat, nebo jako textové/obrázkové vstupy do openAI. Modely (např. GPT-3.5-turbo a GPT-4o) pak předvyplňují pole jako odesílatel, příjemce, datum, místo, incipit, explicit a generují abstrakt dopisu v češtině i angličtině. Logické části jsou rozpoznány a členěny do požadované struktury.
+NETLET Edition Converter umožňuje nahrávat digitalizovanou korespondenci ve formátu PDF. Aplikace generuje obrázky z každé stránky, používá nástroj PERO pro generování ALTO XML souborů pro každou stránku a tyto údaje indexuje do SOLRu. Uživatel může zpracovávat soubory, vybírat oblasti v obrázcích definující dopisy a posílat je do konkrétních polí metadat, nebo jako textové/obrázkové vstupy do openAI. Modely (např. GPT-3.5-turbo a GPT-4o) pak předvyplňují pole jako odesílatel, příjemce, datum, místo, incipit, explicit a generují abstrakt dopisu v češtině i angličtině. Logické části jsou rozpoznány a členěny do požadované struktury.
 
 Všechna pole jsou ručně editovatelná a vygenerovaná metadata lze odeslat do databáze [HIKO](https://github.com/LIBCAS/hiko/wiki/HIKO-software-pro-evidenci-historick%C3%A9-korespondence).
 
