@@ -1,6 +1,5 @@
 Aplikace NETLET Edition Converter běží v prostředí Apache Tomcat a využívá vyhledávací stroj SOLR.
 
-Tomcat:
 Aplikace je nakonfigurována tak, aby běžela jako ROOT webapp v tomcatu. Nasazení aplikace můžeme provést 2 způsoby:
 
 1) Zkopírujeme obsah souboru ROOT.war do adresáře webapps/ROOT umístěném v instalaci tomcatu.
