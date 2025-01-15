@@ -1,12 +1,12 @@
 
 ## Hlavní stránka pro editování dopisu PDF souboru.
 
-![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/e17191a1-1599-4748-afbf-f8694b562cdd)
+![image](https://github.com/user-attachments/assets/a2906b70-680f-44f5-a93d-061a66df3587)
 
 
 ### Editace pole dopisu:
 
-![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/3a03935d-1bf7-46b2-917a-6e86dee8b9af)
+![image](https://github.com/user-attachments/assets/2b10a72b-aea5-4d32-a646-12f5e8f5fd8d)
 
 
 ### Pomocí kontextového menu nad obrázkem:
