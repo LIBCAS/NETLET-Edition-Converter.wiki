@@ -2,7 +2,7 @@
 
 # Home page
 
-![image](https://github.com/user-attachments/assets/18f7eef6-f343-47b9-a290-e82824ef00ea)
+![image](https://github.com/user-attachments/assets/25d40221-326f-483d-ab88-a1e9ad8f1388)
 
 Na domovské stránce je zobrazen seznam všech nahraných souborů PDF na server.
 
