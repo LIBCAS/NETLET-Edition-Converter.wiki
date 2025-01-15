@@ -1,6 +1,5 @@
 
-
-![image](https://github.com/LIBCAS/NETLET-Edition-Converter/assets/5946836/071cfff5-475a-433c-9534-538c40dce548)
+![image](https://github.com/user-attachments/assets/4806089a-7968-4018-8fb7-5a9d13b98bbb)
 
 Podobne jako v dialogu "Přidat nový soubor" plus:
 
